@@ -1,5 +1,5 @@
 # Collection Manager
-
+**Live:** [Website (Vercel)](https://collection-manager-web.vercel.app) · [API health (Vercel)](https://collection-manager-api.vercel.app/api/health) · Floci (on the team laptop): `http://localhost:4566/team27-collection-web/index.html`
 **Introduction to Cloud Computing (25CSCI37H), Group 27**
 
 Collectors of coins, stamps, sneakers and similar items usually keep their records in
